@@ -7,7 +7,10 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+# Dependencies
 node_modules
+
+# Build outputs
 dist
 dist-ssr
 *.local
@@ -16,9 +19,42 @@ dist-ssr
 .vscode/*
 !.vscode/extensions.json
 .idea
-.DS_Store
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Tauri build artifacts
+src-tauri/target/
+*.dmg
+*.app
+*.deb
+*.AppImage
+*.msi
+*.exe
+
+# Rust
+**/*.rs.bk
+Cargo.lock
+
+# Test coverage
+coverage/
+
+# Temporary files
+tmp/
+temp/

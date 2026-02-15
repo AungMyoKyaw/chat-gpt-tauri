@@ -1,10 +1,10 @@
 [package]
 name = "tauri_chat_gpt"
 version = "0.0.1"
-description = " A desktop application built with the Tauri framework that embeds the ChatGPT website for seamless chat functionality"
+description = "A desktop application built with the Tauri framework that embeds the ChatGPT website for seamless chat functionality"
 authors = ["Aung Myo Kyaw"]
-license = ""
-repository = ""
+license = "MIT"
+repository = "https://github.com/AungMyoKyaw/chat-gpt-tauri"
 edition = "2021"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
